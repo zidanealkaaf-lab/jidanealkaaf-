@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum Mandiri - Pengolah Nilai Mahasiswa</title>
+</head>
+<body>
+    <h2>Praktikum 6: Pengolah Nilai Mahasiswa</h2>
+    <p>Silakan buka Console (F12) untuk melihat hasil kelulusan.</p>
+
+    <script>
+        const namaMahasiswa = "Mohammad Zidane Alkaaf";
+        const nilaiTugas = 80;
+        const nilaiUTS = 70;
+        const nilaiUAS = 90;
+
+        // Rumus: Tugas 30% + UTS 30% + UAS 40%
+        const nilaiAkhir = (nilaiTugas * 0.30) + (nilaiUTS * 0.30) + (nilaiUAS * 0.40);
+
+        // Percabangan penentuan kelulusan
+        let statusKelulusan;
+        if (nilaiAkhir >= 60) {
+            statusKelulusan = "LULUS";
+        } else {
+            statusKelulusan = "TIDAK LULUS";
+        }
+
+        // Output wajib melalui console.log()
+        console.log("Nama Mahasiswa   :", namaMahasiswa);
+        console.log("Nilai Akhir      :", nilaiAkhir);
+        console.log("Status Kelulusan :", statusKelulusan);
+    </script>
+</body>
+</html>
